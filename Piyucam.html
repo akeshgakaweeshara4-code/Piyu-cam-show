@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piyu Page</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+/* profile card */
+.card {
+  background: #1e293b;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* profile image */
+.profile {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* name + badge */
+.name {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.badge {
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 7px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+/* buttons */
+button {
+  width: 90%;
+  padding: 15px;
+  margin: 8px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  color: white;
+}
+
+.whatsapp { background: #25D366; }
+.telegram { background: #0088cc; }
+
+/* gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+  <!-- PROFILE IMAGE -->
+  <img src="1.jpg" class="profile">
+
+  <!-- NAME + VERIFIED STYLE -->
+  <div class="name">
+    Piyu <span class="badge">✔</span>
+  </div>
+
+  <p>Welcome 💖</p>
+</div>
+
+<!-- BUTTONS -->
+<button onclick="window.location.href='https://wa.me/947XXXXXXXX'" class="whatsapp">
+  WhatsApp
+</button>
+
+<button onclick="window.location.href='https://t.me/yourusername'" class="telegram">
+  Telegram
+</button>
+
+<!-- GALLERY -->
+<div class="gallery">
+  <img src="1.jpg">
+  <img src="2.jpg">
+  <img src="3.jpg">
+  <img src="4.jpg">
+</div>
+
+</body>
+</html>
